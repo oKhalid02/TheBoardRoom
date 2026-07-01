@@ -15,6 +15,12 @@ Submit a decision. Your board debates it. The chairman decides.
 
 <br/>
 
+### ▶ [ Try the Live Demo ](https://ai-board-room-2wtb.onrender.com/)
+
+<br/>
+
+<br/>
+
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
